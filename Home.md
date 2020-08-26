@@ -19,4 +19,32 @@ les points sur lesquels travailler :
 [Audit realisé avec Measure](https://lighthouse-dot-webdotdevsite.appspot.com//lh/html?url=https%3A%2F%2Fbastien-oc20.github.io%2Focr-projet4%2Fpages%2Farchive%2Findex.html)
 
 ### Performance : 86%
-![86%](https://lighthouse-dot-webdotdevsite.appspot.com//lh/html?url=https%3A%2F%2Fbastien-oc20.github.io%2Focr-projet4%2Fpages%2Farchive%2Findex.html#performance)
+* Les images sont trop volumineuses 
+* leurs formats n'est pas adaptés pour le web 
+* leurs dimensions sont trop grandes
+* Les ressources du rendu des blocs sont trop volumineuses
+* Les fichiers JavaScript sont trop lourdes et obsolètes 
+* Pas de Cache-control 
+
+### Accessibilité : 84%
+* Contraste pas assez élevé (Contrast Ratio:2.22:1)
+* Heading level mal employé 
+* La langue du site n'est pas clairement indiquée lang="defaut" 
+* Absence de texte alternatif "alt" pour les liens  
+
+### Best practise : 85%
+* Les librairies Jquery et bootstrap obsolétes
+* Emploi d'image au lieu d'un text 
+
+### SEO : 78%
+* Absence des balises <meta> pour décrire le site
+* Keyword mal définit
+* Emploi d'attribut style dans les balises HTML
+* Balise <div> trop recurrentes
+* Trop de liens externes inappropriés 
+* Absence du fichier robots.txt
+* Absence du fichier sitemap.xml
+* Absence de la balise canonical
+* Absence du fichier pour contrôler le cache .htaccess
+* Rendu mobile-first non optimisé
+
